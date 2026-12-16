@@ -1,0 +1,25 @@
+/* Vision — Synthezoid — original, local Forge Theme Manager design. */
+:root, body, .dark, .gradio-container, .gradio-container.dark {
+    --av-bg: #101a1a;
+    --av-panel: #182b29;
+    --av-alt: #21413a;
+    --av-input: #132522;
+    --av-line: #365d55;
+    --av-border: #719e86;
+    --av-accent: #a9e2bf;
+    --av-text: #effbf3;
+    --av-muted: #a7c7b9;
+    --av-selected: #2d5042;
+    --av-primary: #326f58;
+    --av-bright: #ecffb9;
+    --av-primary-dark: #285046;
+    --av-radius: 5px;
+    --av-wallpaper: radial-gradient(ellipse at 86% 3%,#4fa58927,transparent 52%),linear-gradient(123deg,transparent 47%,#c7eec40b 48% 49%,transparent 50%),repeating-linear-gradient(57deg,#d5f8c607 0 1px,transparent 1px 62px);
+    --av-header: linear-gradient(105deg,#395548,#182c2a 57%,#502d3e);
+    --av-generate: linear-gradient(128deg,#385e4c,#2e5446 48%,#734257 49%,#513040 100%);
+    --av-primary-hover: linear-gradient(125deg,#326f58,#285046);
+    --av-progress: linear-gradient(90deg,#a9e2bf,#ecffb9);
+    --av-progress-text: #09151c;
+    --av-motif: radial-gradient(ellipse,#f8ffbd 0 19%,#dace7f 20% 27%,#446f60 28% 50%,#a9e2bf 51% 58%,#663a4a 59% 71%,#e2af79 72%);
+    --av-motif-clip: polygon(50% 0,92% 50%,50% 100%,8% 50%);
+}

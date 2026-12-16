@@ -1,0 +1,25 @@
+/* Black Widow — Covert — original, local Forge Theme Manager design. */
+:root, body, .dark, .gradio-container, .gradio-container.dark {
+    --av-bg: #100e13;
+    --av-panel: #1e1b23;
+    --av-alt: #29202a;
+    --av-input: #151119;
+    --av-line: #48323a;
+    --av-border: #9b4e56;
+    --av-accent: #ff7888;
+    --av-text: #f7eeef;
+    --av-muted: #c3a9ae;
+    --av-selected: #492631;
+    --av-primary: #a33245;
+    --av-bright: #ffb5bb;
+    --av-primary-dark: #491a27;
+    --av-radius: 4px;
+    --av-wallpaper: radial-gradient(ellipse at 83% 2%,#9f26332a,transparent 48%),repeating-linear-gradient(90deg,#ff66720a 0 1px,transparent 1px 54px),repeating-linear-gradient(0deg,#ff667206 0 1px,transparent 1px 54px);
+    --av-header: linear-gradient(100deg,#331922,#1d1b25 60%,#321f2a);
+    --av-generate: linear-gradient(115deg,#7c2638 0%,#381923 36%,#53202a 70%,#80263b 100%);
+    --av-primary-hover: linear-gradient(125deg,#a33245,#491a27);
+    --av-progress: linear-gradient(90deg,#ff7888,#ffb5bb);
+    --av-progress-text: #09151c;
+    --av-motif: linear-gradient(160deg,#ff9a9e,#b8253d 43%,#e75d6f 80%,#ffb4bc);
+    --av-motif-clip: polygon(9% 9%,91% 9%,62% 50%,91% 91%,9% 91%,38% 50%);
+}

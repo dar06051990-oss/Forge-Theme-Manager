@@ -1,0 +1,27 @@
+/* Scarlet Witch — Chaos — original, local Forge Theme Manager design. */
+:root, body, .dark, .gradio-container, .gradio-container.dark {
+    --av-bg: #190c17;
+    --av-panel: #2a1528;
+    --av-alt: #3d1c36;
+    --av-input: #201020;
+    --av-line: #633447;
+    --av-border: #b75878;
+    --av-accent: #ffa2c7;
+    --av-text: #fff0f8;
+    --av-muted: #d2a7bd;
+    --av-selected: #55233f;
+    --av-primary: #a42b60;
+    --av-bright: #ffd4e9;
+    --av-primary-dark: #5d1841;
+    --av-radius: 9px;
+    --av-wallpaper: radial-gradient(ellipse at 93% 5%,#cc246a35,transparent 48%),radial-gradient(ellipse at 0% 90%,#82257e2c,transparent 52%),repeating-radial-gradient(ellipse at 90% 15%,#f85e9710 0 1px,transparent 2px 45px);
+    --av-header: linear-gradient(110deg,#632242,#2d162b 45%,#401d39);
+    --av-generate: linear-gradient(135deg,#962651,#5b1746 43%,#7f265e 76%,#a1325c);
+    --av-primary-hover: linear-gradient(125deg,#a42b60,#5d1841);
+    --av-progress: linear-gradient(90deg,#ffa2c7,#ffd4e9);
+    --av-progress-text: #09151c;
+    --av-motif: linear-gradient(160deg,#ffb5d7,#e43d87 48%,#751c60 76%,#e882b6);
+    --av-motif-clip: polygon(0 10%,26% 32%,35% 12%,50% 45%,65% 12%,74% 32%,100% 10%,79% 71%,60% 88%,50% 64%,40% 88%,21% 71%);
+    --av-motif-width: 100px;
+    --av-motif-height: 78px;
+}

@@ -1,0 +1,166 @@
+/* Forge Theme Manager: shared structure for the original Avengers-inspired themes.
+   The palette and geometric artwork are supplied by each theme's own CSS file.
+   All changes are visual; no dimensions of Forge controls or JS are changed. */
+:root, body, .dark, .gradio-container, .gradio-container.dark {
+    --body-background-fill: var(--av-bg);
+    --body-text-color: var(--av-text);
+    --body-text-color-subdued: var(--av-muted);
+    --background-fill-primary: var(--av-panel);
+    --background-fill-secondary: var(--av-alt);
+    --block-background-fill: transparent;
+    --block-border-color: var(--av-line);
+    --block-title-text-color: var(--av-accent);
+    --block-label-text-color: var(--av-accent);
+    --block-label-background-fill: var(--av-panel);
+    --border-color-primary: var(--av-line);
+    --border-color-accent: var(--av-accent);
+    --color-accent: var(--av-accent);
+    --color-accent-soft: var(--av-selected);
+    --input-background-fill: var(--av-input);
+    --input-background-fill-hover: var(--av-alt);
+    --input-border-color: var(--av-line);
+    --input-border-color-hover: var(--av-border);
+    --input-border-color-focus: var(--av-accent);
+    --input-placeholder-color: var(--av-muted);
+    --input-radius: var(--av-radius);
+    --block-radius: var(--av-radius);
+    --button-primary-background-fill: var(--av-generate);
+    --button-primary-background-fill-hover: var(--av-primary-hover);
+    --button-primary-border-color: var(--av-border);
+    --button-primary-border-color-hover: var(--av-accent);
+    --button-primary-text-color: var(--av-text);
+    --button-primary-text-color-hover: #fff;
+    --button-secondary-background-fill: linear-gradient(150deg,var(--av-alt),var(--av-panel));
+    --button-secondary-background-fill-hover: var(--av-selected);
+    --button-secondary-border-color: var(--av-line);
+    --button-secondary-border-color-hover: var(--av-accent);
+    --button-secondary-text-color: var(--av-text);
+    --button-secondary-text-color-hover: var(--av-accent);
+    --button-large-radius: var(--av-radius);
+    --button-small-radius: var(--av-radius);
+    --checkbox-background-color: var(--av-input);
+    --checkbox-background-color-selected: var(--av-primary);
+    --checkbox-border-color: var(--av-line);
+    --checkbox-border-color-selected: var(--av-accent);
+    --checkbox-label-background-fill: var(--av-panel);
+    --checkbox-label-background-fill-selected: var(--av-selected);
+    --checkbox-label-border-color: var(--av-line);
+    --checkbox-label-border-color-selected: var(--av-accent);
+    --checkbox-label-text-color: var(--av-text);
+    --checkbox-label-text-color-selected: var(--av-text);
+    --slider-color: var(--av-accent);
+    --neutral-100: var(--av-line);
+    --neutral-200: var(--av-alt);
+    --neutral-300: var(--av-border);
+    --neutral-700: var(--av-border);
+    --neutral-800: var(--av-alt);
+    --neutral-900: var(--av-panel);
+    --primary-500: var(--av-primary);
+    --primary-700: var(--av-border);
+    --primary-800: var(--av-line);
+    --av-glow: 0 0 12px color-mix(in srgb,var(--av-accent) 28%,transparent);
+}
+html, body { background-color: var(--av-bg) !important; color-scheme: dark; }
+.gradio-container {
+    color: var(--av-text);
+    background-color: var(--av-bg) !important;
+    background-image: var(--av-wallpaper);
+}
+#quicksettings {
+    background: var(--av-header);
+    border-bottom: 1px solid var(--av-border);
+    box-shadow: 0 2px 12px #0005;
+}
+.gradio-container .tab-nav > button {
+    color: var(--av-muted);
+    border-bottom: 2px solid transparent;
+}
+.gradio-container .tab-nav > button:hover { color: var(--av-accent); }
+.gradio-container .tab-nav > button.selected,
+.gradio-container .tab-nav > button[aria-selected="true"] {
+    color: var(--av-accent) !important;
+    border-bottom-color: var(--av-accent) !important;
+    background: linear-gradient(0deg,color-mix(in srgb,var(--av-accent) 12%,transparent),transparent);
+}
+.gradio-container #settings > div.tab-nav button.selected { background:var(--av-selected); }
+.gradio-container :is(textarea,input[type="number"],input[type="text"],input[type="search"]) {
+    color: var(--av-text); caret-color: var(--av-accent);
+}
+.gradio-container :is(textarea,input[type="text"],input[type="number"],input[type="search"],button):focus-visible {
+    outline: 2px solid var(--av-accent); outline-offset: -1px;
+}
+.gradio-container :is(input[type="range"],input[type="checkbox"],input[type="radio"]) { accent-color: var(--av-accent); }
+.gradio-container .gradio-slider input[type="range"]::-webkit-slider-thumb {
+    border-color: var(--av-accent); box-shadow: var(--av-glow);
+}
+div.block.gradio-accordion {
+    border-color: var(--av-line) !important;
+    border-radius: var(--av-radius) !important;
+    background: linear-gradient(120deg,color-mix(in srgb,var(--av-alt) 70%,transparent),color-mix(in srgb,var(--av-panel) 65%,transparent));
+}
+.gradio-container .gradio-dropdown ul.options {
+    background: var(--av-panel); border-color: var(--av-line);
+}
+.gradio-container .gradio-dropdown ul.options li.item.selected,
+.dark .gradio-dropdown ul.options li.item.selected {
+    background: var(--av-selected); color: var(--av-accent);
+}
+#txt2img_generate, #img2img_generate {
+    color: var(--av-text) !important;
+    background: var(--av-generate) !important;
+    border: 1px solid var(--av-border) !important;
+    border-radius: var(--av-radius) !important;
+    font-weight: 700;
+    letter-spacing: .045em;
+    text-shadow: 0 1px 3px #000;
+    box-shadow: inset 0 1px 0 #ffffff20,var(--av-glow);
+}
+#txt2img_generate:hover, #img2img_generate:hover {
+    background:var(--av-primary-hover) !important;
+    border-color:var(--av-accent) !important;
+    box-shadow:var(--av-glow);
+}
+.gradio-button.generate-box-skip, .gradio-button.generate-box-interrupt, .gradio-button.generate-box-interrupting {
+    background:linear-gradient(140deg,var(--av-alt),var(--av-panel)) !important;
+    color:var(--av-text) !important;
+    border-color:var(--av-border) !important;
+}
+.gradio-button.generate-box-skip:hover, .gradio-button.generate-box-interrupt:hover, .gradio-button.generate-box-interrupting:hover {
+    background:var(--av-selected) !important;
+}
+.progressDiv, .dark .progressDiv { background:var(--av-alt); box-shadow:inset 0 0 0 1px var(--av-line); }
+.progressDiv .progress {
+    background:var(--av-progress); color:var(--av-progress-text);
+    box-shadow:var(--av-glow);
+}
+.block.token-counter span { border-color:var(--av-border) !important; }
+.block.token-counter.error span { border-color:#ff6577 !important; }
+.extra-network-pane .card, .standalone-card-preview.card {
+    border-radius:var(--av-radius); box-shadow:0 0 0 1px var(--av-line),0 3px 12px #0008;
+}
+.extra-network-pane .card:hover { box-shadow:0 0 0 1px var(--av-accent),var(--av-glow); }
+.extra-network-pane .card .actions { background:linear-gradient(0deg,var(--av-bg),color-mix(in srgb,var(--av-bg) 85%,transparent)); }
+.extra-network-pane .card .actions .name { color:var(--av-text); }
+.extra-network-pane .card-button:hover, .extra-network-pane .card ul a:hover { color:var(--av-accent); }
+#context-menu { background:var(--av-panel); border-color:var(--av-border);box-shadow:var(--av-glow); }
+.context-menu-items a:hover { background:var(--av-selected); color:var(--av-accent); }
+.rap-btn.rap-active { color:var(--av-accent) !important; border-color:var(--av-accent) !important; box-shadow:var(--av-glow); }
+/* Unique geometric corner ornament; never captures a click or affects the grid. */
+body::before {
+    content:"";
+    position:fixed;
+    right:16px;
+    bottom:16px;
+    width:var(--av-motif-width,84px);
+    height:var(--av-motif-height,84px);
+    border-radius:var(--av-motif-radius,0);
+    background:var(--av-motif);
+    clip-path:var(--av-motif-clip,none);
+    transform:var(--av-motif-transform,none);
+    opacity:.64;
+    pointer-events:none !important;
+    user-select:none;
+    z-index:20;
+    filter:drop-shadow(0 0 7px var(--av-accent));
+}
+@media (max-width:1100px) { body::before { display:none; } }

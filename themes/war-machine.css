@@ -1,0 +1,25 @@
+/* War Machine — Armor — original, local Forge Theme Manager design. */
+:root, body, .dark, .gradio-container, .gradio-container.dark {
+    --av-bg: #101419;
+    --av-panel: #202831;
+    --av-alt: #2e3743;
+    --av-input: #161e27;
+    --av-line: #475562;
+    --av-border: #8496a7;
+    --av-accent: #b1d1e8;
+    --av-text: #edf3f7;
+    --av-muted: #acb7c4;
+    --av-selected: #3c4653;
+    --av-primary: #596d82;
+    --av-bright: #e4f4ff;
+    --av-primary-dark: #34414f;
+    --av-radius: 2px;
+    --av-wallpaper: radial-gradient(ellipse at 93% 5%,#819aaa26,transparent 54%),repeating-linear-gradient(0deg,#b4cde30a 0 1px,transparent 1px 33px),repeating-linear-gradient(90deg,#b4cde30a 0 1px,transparent 1px 33px);
+    --av-header: linear-gradient(110deg,#3e4a57,#222c36 55%,#3f454e);
+    --av-generate: linear-gradient(125deg,#4b5c6e 0 25%,#33404d 26% 71%,#5b5060 72% 100%);
+    --av-primary-hover: linear-gradient(125deg,#596d82,#34414f);
+    --av-progress: linear-gradient(90deg,#b1d1e8,#e4f4ff);
+    --av-progress-text: #09151c;
+    --av-motif: linear-gradient(145deg,#aab9c5 0 17%,#414d59 18% 28%,#d7e2e8 29% 42%,#bf5967 43% 52%,#414f5d 53% 70%,#a0b0c3 71% 100%);
+    --av-motif-clip: polygon(8% 18%,32% 8%,68% 8%,92% 18%,80% 73%,65% 92%,35% 92%,20% 73%);
+}

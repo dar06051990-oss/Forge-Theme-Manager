@@ -1,0 +1,27 @@
+/* Black Panther — Vibranium — original, local Forge Theme Manager design. */
+:root, body, .dark, .gradio-container, .gradio-container.dark {
+    --av-bg: #101015;
+    --av-panel: #1c1c25;
+    --av-alt: #2b2638;
+    --av-input: #16151e;
+    --av-line: #443b57;
+    --av-border: #947ca9;
+    --av-accent: #d0adee;
+    --av-text: #f4effa;
+    --av-muted: #bdb1c8;
+    --av-selected: #3e3153;
+    --av-primary: #66518d;
+    --av-bright: #eee4ff;
+    --av-primary-dark: #3d3054;
+    --av-radius: 2px;
+    --av-wallpaper: radial-gradient(ellipse at 92% 4%,#69519d29,transparent 47%),repeating-linear-gradient(120deg,#9e84c50b 0 1px,transparent 1px 35px),repeating-linear-gradient(60deg,#9e84c507 0 1px,transparent 1px 35px);
+    --av-header: linear-gradient(110deg,#332a44,#1f1d29 60%,#332740);
+    --av-generate: linear-gradient(125deg,#272338 0 21%,#47375c 21% 25%,#332c48 25% 75%,#47375c 75% 79%,#272338 79%);
+    --av-primary-hover: linear-gradient(125deg,#66518d,#3d3054);
+    --av-progress: linear-gradient(90deg,#d0adee,#eee4ff);
+    --av-progress-text: #09151c;
+    --av-motif: linear-gradient(135deg,#dde0ed,#9474ba 38%,#413055 47%,#c1a8ec 75%,#e0d9eb);
+    --av-motif-clip: polygon(0 13%,22% 22%,30% 4%,38% 34%,50% 62%,62% 34%,70% 4%,78% 22%,100% 13%,82% 66%,65% 91%,50% 76%,35% 91%,18% 66%);
+    --av-motif-width: 103px;
+    --av-motif-height: 78px;
+}

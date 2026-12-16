@@ -1,0 +1,26 @@
+/* Spider-Man — Web — original, local Forge Theme Manager design. */
+:root, body, .dark, .gradio-container, .gradio-container.dark {
+    --av-bg: #10151f;
+    --av-panel: #1b283a;
+    --av-alt: #263752;
+    --av-input: #141f30;
+    --av-line: #3b536d;
+    --av-border: #777fba;
+    --av-accent: #80caff;
+    --av-text: #f4f4ff;
+    --av-muted: #acbcd1;
+    --av-selected: #34344e;
+    --av-primary: #9c3447;
+    --av-bright: #e8f4ff;
+    --av-primary-dark: #4f2539;
+    --av-radius: 7px;
+    --av-wallpaper: radial-gradient(ellipse at 95% 0%,#a42c3e30,transparent 54%),repeating-conic-gradient(from 12deg at 94% 7%,#bfdef014 0deg 1deg,transparent 1deg 28deg),repeating-radial-gradient(circle at 94% 7%,#bfdff00c 0 1px,transparent 1px 64px);
+    --av-header: linear-gradient(105deg,#50243a,#1e2c43 40%,#26395b);
+    --av-generate: linear-gradient(115deg,#8b2f43 0 37%,#25446c 38% 67%,#a13e4e 68% 100%);
+    --av-primary-hover: linear-gradient(125deg,#9c3447,#4f2539);
+    --av-progress: linear-gradient(90deg,#80caff,#e8f4ff);
+    --av-progress-text: #09151c;
+    --av-motif: radial-gradient(circle,#ebf7ff 0 5%,transparent 6%),repeating-radial-gradient(circle,transparent 0 13%,#d6eeffb0 14% 15%,transparent 16% 26%),repeating-conic-gradient(from 10deg,#d6eeff 0deg 2deg,transparent 3deg 45deg);
+    --av-motif-clip: circle(46%);
+    --av-motif-radius: 50%;
+}

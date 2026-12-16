@@ -1,0 +1,235 @@
+/* FORGE NEO — IRON MAN HUD (experimental local theme)
+   Managed dynamically by Forge Theme Manager; do not install as user.css.
+   Keep the original style.css. CSS reactor decoration is included.
+   The optional character image is disabled by default.
+   All visual tuning is in section 1. No layout or generation logic changed. */
+
+/* 1. НАСТРОЙКИ ТЕМЫ — меняй значения здесь */
+:root, body, .dark, .gradio-container, .gradio-container.dark {
+    --hud-bg: #100e12;
+    --hud-panel: #19171c;
+    --hud-panel-alt: #241a1e;
+    --hud-input: #141216;
+    --hud-metal: #3b3035;
+    --hud-red: #b51f32;
+    --hud-red-dark: #50101c;
+    --hud-gold: #e6b65f;
+    --hud-gold-dim: #846336;
+    --hud-cyan: #62e5ff;
+    --hud-text: #f0e9e4;
+    --hud-muted: #bdb1b0;
+    --hud-radius: 6px;
+    --hud-glow: 0 0 10px #62e5ff35;
+    --hud-character: none;
+    --hud-character-width: 190px;
+    --hud-character-height: 300px;
+    --hud-character-right: 14px;
+    --hud-character-bottom: 12px;
+    --hud-character-opacity: 0.78;
+
+    /* 2. Реальные переменные темы Gradio / Forge */
+    --body-background-fill: var(--hud-bg);
+    --body-text-color: var(--hud-text);
+    --body-text-color-subdued: var(--hud-muted);
+    --background-fill-primary: var(--hud-panel);
+    --background-fill-secondary: var(--hud-panel-alt);
+    --block-background-fill: transparent;
+    --block-border-color: var(--hud-gold-dim);
+    --block-title-text-color: var(--hud-gold);
+    --block-label-text-color: var(--hud-gold);
+    --block-label-background-fill: var(--hud-panel);
+    --border-color-primary: var(--hud-metal);
+    --border-color-accent: var(--hud-gold);
+    --color-accent: var(--hud-cyan);
+    --color-accent-soft: #16343f;
+    --input-background-fill: var(--hud-input);
+    --input-background-fill-hover: var(--hud-panel-alt);
+    --input-border-color: var(--hud-metal);
+    --input-border-color-hover: var(--hud-gold-dim);
+    --input-border-color-focus: var(--hud-cyan);
+    --input-placeholder-color: var(--hud-muted);
+    --input-radius: var(--hud-radius);
+    --button-primary-background-fill: linear-gradient(155deg,#a32935,#55101b);
+    --button-primary-background-fill-hover: linear-gradient(155deg,#d13b48,#7b1526);
+    --button-primary-border-color: var(--hud-gold);
+    --button-primary-border-color-hover: var(--hud-cyan);
+    --button-primary-text-color: #fff3da;
+    --button-primary-text-color-hover: #fff;
+    --button-secondary-background-fill: linear-gradient(160deg,#33282d,#1b171c);
+    --button-secondary-background-fill-hover: linear-gradient(160deg,#54232d,#2b1b20);
+    --button-secondary-border-color: var(--hud-gold-dim);
+    --button-secondary-border-color-hover: var(--hud-gold);
+    --button-secondary-text-color: var(--hud-text);
+    --button-secondary-text-color-hover: var(--hud-gold);
+    --button-large-radius: var(--hud-radius);
+    --button-small-radius: var(--hud-radius);
+    --checkbox-background-color: var(--hud-input);
+    --checkbox-background-color-selected: var(--hud-red);
+    --checkbox-border-color: var(--hud-gold-dim);
+    --checkbox-border-color-selected: var(--hud-gold);
+    --checkbox-label-background-fill: var(--hud-panel);
+    --checkbox-label-background-fill-selected: #48212a;
+    --checkbox-label-border-color: var(--hud-metal);
+    --checkbox-label-border-color-selected: var(--hud-gold);
+    --slider-color: var(--hud-cyan);
+    --neutral-100: #49363a;
+    --neutral-200: #38282e;
+    --neutral-300: #56303a;
+    --neutral-700: #56303a;
+    --neutral-800: #38282e;
+    --neutral-900: #301d24;
+    --primary-500: var(--hud-red);
+    --primary-700: #53222d;
+    --primary-800: var(--hud-gold-dim);
+}
+
+/* 3. Фон: металлические панели, мягкая сетка HUD */
+html, body { background-color: var(--hud-bg) !important; color-scheme: dark; }
+.gradio-container {
+    background-color: var(--hud-bg) !important;
+    background-image:
+      radial-gradient(ellipse at 90% 0%, #61162335, transparent 48%),
+      radial-gradient(ellipse at 0% 95%, #15536b20, transparent 46%),
+      linear-gradient(#e6b65f06 1px, transparent 1px),
+      linear-gradient(90deg, #e6b65f06 1px, transparent 1px);
+    background-size: auto, auto, 32px 32px, 32px 32px;
+    color: var(--hud-text);
+}
+
+/* 4. Верхняя панель и вкладки */
+#quicksettings {
+    background: linear-gradient(115deg,#36161e,#19171c 42%,#281c20);
+    border-bottom: 1px solid var(--hud-gold-dim);
+    box-shadow: 0 2px 14px #0008;
+}
+.gradio-container .tab-nav > button {
+    color: var(--hud-muted);
+    border-bottom: 2px solid transparent;
+    transition: color .15s, background-color .15s, border-color .15s;
+}
+.gradio-container .tab-nav > button:hover { color: var(--hud-gold); }
+.gradio-container .tab-nav > button.selected,
+.gradio-container .tab-nav > button[aria-selected="true"] {
+    color: var(--hud-cyan) !important;
+    background: linear-gradient(0deg,#62e5ff13,transparent);
+    border-bottom-color: var(--hud-cyan) !important;
+    text-shadow: 0 0 8px #62e5ff45;
+}
+#settings > div.tab-nav button.selected { background: #48212a; }
+
+/* 5. Поля, ползунки, кнопки и раскрывающиеся блоки */
+.gradio-container :is(textarea, input[type="number"], input[type="text"], input[type="search"]) {
+    color: var(--hud-text);
+    caret-color: var(--hud-cyan);
+}
+.gradio-container :is(textarea, input[type="number"], input[type="text"], input[type="search"]):focus-visible {
+    outline: 1px solid var(--hud-cyan);
+    outline-offset: -1px;
+    box-shadow: var(--hud-glow);
+}
+.gradio-container :is(input[type="range"], input[type="checkbox"], input[type="radio"]) {
+    accent-color: var(--hud-cyan);
+}
+.gradio-container .gradio-slider input[type="range"]::-webkit-slider-thumb {
+    border-color: var(--hud-cyan);
+    box-shadow: 0 0 7px #62e5ff65;
+}
+.gradio-container button:focus-visible { outline: 2px solid var(--hud-cyan); outline-offset: 1px; }
+div.block.gradio-accordion {
+    border-color: var(--hud-gold-dim) !important;
+    border-radius: var(--hud-radius) !important;
+    background: linear-gradient(120deg,#24191d88,#15141955);
+}
+.gradio-container .gradio-dropdown ul.options {
+    background: var(--hud-panel);
+    border-color: var(--hud-gold-dim);
+}
+.gradio-container .gradio-dropdown ul.options li.item.selected,
+.dark .gradio-dropdown ul.options li.item.selected { background: #54232d; color: var(--hud-gold); }
+
+/* 6. Generate — броня + реактор */
+#txt2img_generate, #img2img_generate {
+    color: #fff4d8 !important;
+    font-weight: 700;
+    letter-spacing: 0.07em;
+    border: 1px solid var(--hud-gold) !important;
+    border-radius: var(--hud-radius) !important;
+    background:
+      radial-gradient(circle at 9% 50%, #ecfdff 0 3px,#62e5ff 4px 6px,#123945 7px 10px,#62e5ff 11px 12px,transparent 13px),
+      linear-gradient(125deg,#d03a42 0%,#8d1728 38%,#4b0d1a 72%,#991f30 100%) !important;
+    text-shadow: 0 1px 3px #000;
+    box-shadow: inset 0 0 0 2px #e6b65f25, inset 0 1px 0 #ffffff35,0 0 12px #b51f3255;
+}
+#txt2img_generate:hover, #img2img_generate:hover {
+    border-color: var(--hud-cyan) !important;
+    box-shadow: inset 0 0 0 2px #e6b65f30,0 0 18px #62e5ff55;
+}
+.gradio-button.generate-box-skip, .gradio-button.generate-box-interrupt, .gradio-button.generate-box-interrupting {
+    background: linear-gradient(145deg,#70232c,#31131a) !important;
+    color: #fff0d4 !important;
+    border-color: var(--hud-gold-dim) !important;
+}
+.gradio-button.generate-box-skip:hover, .gradio-button.generate-box-interrupt:hover, .gradio-button.generate-box-interrupting:hover {
+    background: #b51f32 !important;
+}
+
+/* 7. Прогресс генерации — заряд реактора */
+.progressDiv, .dark .progressDiv { background: #241c21; box-shadow: inset 0 0 0 1px var(--hud-gold-dim); }
+.progressDiv .progress {
+    background: linear-gradient(90deg,#17617b,#62e5ff,#c4faff);
+    color: #091a21;
+    box-shadow: 0 0 12px #62e5ff80;
+}
+.block.token-counter span { border-color: #62e5ff65 !important; box-shadow: 0 0 9px #62e5ff25; }
+.block.token-counter.error span { border-color: #ed5565 !important; box-shadow: 0 0 9px #ed556545; }
+
+/* 8. Карточки моделей / LoRA и контекстное меню */
+.extra-network-pane .card, .standalone-card-preview.card {
+    border-radius: var(--hud-radius);
+    box-shadow: 0 0 0 1px #84633688,0 3px 12px #0008;
+}
+.extra-network-pane .card:hover { box-shadow: 0 0 0 1px var(--hud-cyan),0 0 12px #62e5ff55; }
+.extra-network-pane .card .actions { background: linear-gradient(0deg,#160d12eb,#160d12ad); }
+.extra-network-pane .card .actions .name { color: #f8dca6; }
+.extra-network-pane .card-button:hover, .extra-network-pane .card ul a:hover { color: var(--hud-cyan); }
+#context-menu { background: var(--hud-panel); border-color: var(--hud-gold); box-shadow: var(--hud-glow); }
+.context-menu-items a:hover { background: #54232d; color: var(--hud-gold); }
+
+/* 9. Resolution Advanced Plus: только цвета, без изменений логики */
+.rap-btn.rap-active { color: var(--hud-cyan) !important; border-color: var(--hud-cyan) !important; box-shadow: var(--hud-glow); }
+
+/* 10. Декор угла. PNG необязателен: под ним всегда виден реактор.
+   Оба псевдоэлемента прозрачны для мыши. На узком экране скрываются.
+   Чтобы выключить персонажа: --hud-character: none;
+   Чтобы выключить весь декор: раскомментируй правило в конце. */
+body::before, body::after {
+    content: "";
+    position: fixed;
+    pointer-events: none !important;
+    user-select: none;
+    z-index: 20;
+}
+body::before {
+    right: var(--hud-character-right);
+    bottom: var(--hud-character-bottom);
+    width: 76px;
+    height: 76px;
+    border-radius: 50%;
+    opacity: .58;
+    background:
+      radial-gradient(circle,#d8fcff 0 10%,#62e5ff 11% 18%,#103a49 19% 34%,#62e5ff 35% 38%,transparent 39%),
+      repeating-conic-gradient(from 15deg,#62e5ff90 0deg 8deg,transparent 8deg 30deg);
+    border: 2px solid #62e5ff80;
+    box-shadow: 0 0 18px #62e5ff50,inset 0 0 12px #62e5ff40;
+}
+body::after {
+    right: var(--hud-character-right);
+    bottom: calc(var(--hud-character-bottom) + 35px);
+    width: var(--hud-character-width);
+    height: var(--hud-character-height);
+    background: var(--hud-character) no-repeat bottom right / contain;
+    opacity: var(--hud-character-opacity);
+    filter: drop-shadow(0 0 8px #62e5ff55);
+}
+@media (max-width: 1100px) { body::before, body::after { display: none; } }
+/* body::before, body::after { display: none !important; } */

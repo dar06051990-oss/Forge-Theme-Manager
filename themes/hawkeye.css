@@ -1,0 +1,25 @@
+/* Hawkeye — Archer — original, local Forge Theme Manager design. */
+:root, body, .dark, .gradio-container, .gradio-container.dark {
+    --av-bg: #120f1c;
+    --av-panel: #21192d;
+    --av-alt: #30233f;
+    --av-input: #181323;
+    --av-line: #503960;
+    --av-border: #9a72bd;
+    --av-accent: #d4a3ff;
+    --av-text: #f6edff;
+    --av-muted: #c1afd3;
+    --av-selected: #433057;
+    --av-primary: #8252a6;
+    --av-bright: #ecd0ff;
+    --av-primary-dark: #3a254f;
+    --av-radius: 7px;
+    --av-wallpaper: radial-gradient(ellipse at 98% 4%,#7b46b52d,transparent 52%),repeating-linear-gradient(145deg,#d9afff09 0 2px,transparent 2px 38px);
+    --av-header: linear-gradient(105deg,#372448,#211b2e 65%,#30223e);
+    --av-generate: linear-gradient(120deg,#5b3b76,#3d2c50 52%,#654281);
+    --av-primary-hover: linear-gradient(125deg,#8252a6,#3a254f);
+    --av-progress: linear-gradient(90deg,#d4a3ff,#ecd0ff);
+    --av-progress-text: #09151c;
+    --av-motif: radial-gradient(circle,#f9e6ff 0 8%,transparent 9% 22%,#bd87f4 23% 27%,transparent 28% 42%,#9d67d1 43% 47%,transparent 48% 62%,#d1a2fc 63% 67%,transparent 68%);
+    --av-motif-radius: 50%;
+}

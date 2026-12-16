@@ -1,0 +1,25 @@
+/* Captain Marvel — Cosmic — original, local Forge Theme Manager design. */
+:root, body, .dark, .gradio-container, .gradio-container.dark {
+    --av-bg: #111521;
+    --av-panel: #1b2940;
+    --av-alt: #2d3653;
+    --av-input: #141f31;
+    --av-line: #465575;
+    --av-border: #a69273;
+    --av-accent: #ffd88c;
+    --av-text: #fff6e6;
+    --av-muted: #c0c5d5;
+    --av-selected: #3b3853;
+    --av-primary: #9b4146;
+    --av-bright: #fff1b1;
+    --av-primary-dark: #492c41;
+    --av-radius: 5px;
+    --av-wallpaper: radial-gradient(ellipse at 92% 0%,#e6b24c2d,transparent 46%),radial-gradient(ellipse at 4% 97%,#25458a2c,transparent 53%),repeating-linear-gradient(115deg,#efcc7f07 0 1px,transparent 1px 67px);
+    --av-header: linear-gradient(110deg,#633545,#26364f 47%,#605039);
+    --av-generate: linear-gradient(118deg,#873d4a 0 29%,#34456a 30% 64%,#8b5447 65% 100%);
+    --av-primary-hover: linear-gradient(125deg,#9b4146,#492c41);
+    --av-progress: linear-gradient(90deg,#ffd88c,#fff1b1);
+    --av-progress-text: #09151c;
+    --av-motif: radial-gradient(circle,#fffbe9 0 14%,#ffe39a 15% 27%,#d58942 28% 49%,#ffe08b 50% 100%);
+    --av-motif-clip: polygon(50% 0%,59% 34%,82% 18%,66% 41%,100% 50%,66% 59%,82% 82%,59% 66%,50% 100%,41% 66%,18% 82%,34% 59%,0 50%,34% 41%,18% 18%,41% 34%);
+}

@@ -1,0 +1,26 @@
+/* Thor — Thunder — original, local Forge Theme Manager design. */
+:root, body, .dark, .gradio-container, .gradio-container.dark {
+    --av-bg: #0c111c;
+    --av-panel: #182332;
+    --av-alt: #21354c;
+    --av-input: #101a29;
+    --av-line: #34526a;
+    --av-border: #8aaccb;
+    --av-accent: #a9d8ff;
+    --av-text: #edf5ff;
+    --av-muted: #a5bacd;
+    --av-selected: #283e58;
+    --av-primary: #315c96;
+    --av-bright: #e9faff;
+    --av-primary-dark: #1e3155;
+    --av-radius: 3px;
+    --av-wallpaper: radial-gradient(ellipse at 75% 0%,#a7d6ff27,transparent 45%),repeating-linear-gradient(115deg,#c1dfff08 0 2px,transparent 2px 63px),radial-gradient(ellipse at 0% 100%,#755bbc21,transparent 55%);
+    --av-header: linear-gradient(125deg,#2c4260,#192634 56%,#272443);
+    --av-generate: linear-gradient(112deg,#41668e 0%,#2b4467 40%,#1d2849 44%,#344b77 100%);
+    --av-primary-hover: linear-gradient(125deg,#315c96,#1e3155);
+    --av-progress: linear-gradient(90deg,#a9d8ff,#e9faff);
+    --av-progress-text: #09151c;
+    --av-motif: linear-gradient(155deg,#f8ffff,#a6d9ff 38%,#518af4 68%,#d3efff);
+    --av-motif-clip: polygon(55% 0,17% 49%,43% 49%,27% 100%,84% 39%,55% 39%,73% 0);
+    --av-motif-transform: rotate(8deg);
+}

@@ -1,0 +1,25 @@
+/* Ant-Man — Quantum — original, local Forge Theme Manager design. */
+:root, body, .dark, .gradio-container, .gradio-container.dark {
+    --av-bg: #121216;
+    --av-panel: #23242b;
+    --av-alt: #332c34;
+    --av-input: #191920;
+    --av-line: #50515b;
+    --av-border: #a18f96;
+    --av-accent: #ff9298;
+    --av-text: #f7f2f4;
+    --av-muted: #bfc0c8;
+    --av-selected: #4c303a;
+    --av-primary: #9a3946;
+    --av-bright: #ffcbc9;
+    --av-primary-dark: #512a34;
+    --av-radius: 3px;
+    --av-wallpaper: radial-gradient(ellipse at 96% 5%,#9a2c4229,transparent 53%),repeating-linear-gradient(60deg,#d0d5e00b 0 1px,transparent 1px 42px),repeating-linear-gradient(-60deg,#d0d5e009 0 1px,transparent 1px 42px);
+    --av-header: linear-gradient(105deg,#42242f,#2a2a32 49%,#473640);
+    --av-generate: linear-gradient(120deg,#73343e 0 36%,#44434e 37% 62%,#843b46 63% 100%);
+    --av-primary-hover: linear-gradient(125deg,#9a3946,#512a34);
+    --av-progress: linear-gradient(90deg,#ff9298,#ffcbc9);
+    --av-progress-text: #09151c;
+    --av-motif: radial-gradient(circle,#ffd4d4 0 8%,#af3343 9% 19%,#25252c 20% 37%,#c0c4d1 38% 47%,#282a34 48% 63%,#a64751 64% 77%,#d7c8ce 78%);
+    --av-motif-clip: polygon(25% 2%,75% 2%,100% 50%,75% 98%,25% 98%,0 50%);
+}

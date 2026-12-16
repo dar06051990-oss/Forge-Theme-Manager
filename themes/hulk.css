@@ -1,0 +1,26 @@
+/* Hulk — Gamma — original, local Forge Theme Manager design. */
+:root, body, .dark, .gradio-container, .gradio-container.dark {
+    --av-bg: #10190e;
+    --av-panel: #1d291b;
+    --av-alt: #2c3b25;
+    --av-input: #142113;
+    --av-line: #425c36;
+    --av-border: #71974c;
+    --av-accent: #a7eb67;
+    --av-text: #ebf6e2;
+    --av-muted: #afc2a4;
+    --av-selected: #344c27;
+    --av-primary: #44782c;
+    --av-bright: #dbff9b;
+    --av-primary-dark: #263d1f;
+    --av-radius: 2px;
+    --av-wallpaper: radial-gradient(ellipse at 100% 0%,#75b83d25,transparent 55%),repeating-linear-gradient(32deg,#afef6607 0 1px,transparent 1px 47px),repeating-linear-gradient(153deg,#4565350a 0 3px,transparent 3px 78px);
+    --av-header: linear-gradient(105deg,#293b23,#18271a 55%,#472c52);
+    --av-generate: linear-gradient(125deg,#3c5a2a 0%,#31512a 48%,#43304f 49%,#52375f 100%);
+    --av-primary-hover: linear-gradient(125deg,#44782c,#263d1f);
+    --av-progress: linear-gradient(90deg,#a7eb67,#dbff9b);
+    --av-progress-text: #09151c;
+    --av-motif: radial-gradient(circle,#daff9d 0 12%,#182b16 13% 24%,transparent 25%),conic-gradient(from 25deg,#b3e846 0deg 53deg,transparent 53deg 120deg,#b3e846 120deg 173deg,transparent 173deg 240deg,#b3e846 240deg 293deg,transparent 293deg 360deg);
+    --av-motif-radius: 50%;
+    --av-motif-clip: circle(46%);
+}

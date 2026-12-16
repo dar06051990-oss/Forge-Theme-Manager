@@ -1,0 +1,25 @@
+/* Captain America — Shield — original, local Forge Theme Manager design. */
+:root, body, .dark, .gradio-container, .gradio-container.dark {
+    --av-bg: #0c1422;
+    --av-panel: #142237;
+    --av-alt: #1c3049;
+    --av-input: #101d2e;
+    --av-line: #344c68;
+    --av-border: #8babc8;
+    --av-accent: #a5d6ff;
+    --av-text: #edf5ff;
+    --av-muted: #aabdce;
+    --av-selected: #2b405b;
+    --av-primary: #285c97;
+    --av-bright: #e4f4ff;
+    --av-primary-dark: #163358;
+    --av-radius: 5px;
+    --av-wallpaper: radial-gradient(ellipse at 86% 4%,#436ca52b,transparent 58%),repeating-linear-gradient(135deg,#a4c9f009 0 1px,transparent 1px 42px);
+    --av-header: linear-gradient(105deg,#283f64,#19283e 55%,#5f2530);
+    --av-generate: linear-gradient(90deg,#973847 0 4%,#254b78 4% 91%,#973847 91% 100%);
+    --av-primary-hover: linear-gradient(125deg,#285c97,#163358);
+    --av-progress: linear-gradient(90deg,#a5d6ff,#e4f4ff);
+    --av-progress-text: #09151c;
+    --av-motif: radial-gradient(circle,#e8f4ff 0 13%,#315d96 14% 30%,#e0e8ed 31% 40%,#ba4052 41% 56%,#dce5ec 57% 67%,#9f283c 68% 82%,transparent 83%);
+    --av-motif-radius: 50%;
+}

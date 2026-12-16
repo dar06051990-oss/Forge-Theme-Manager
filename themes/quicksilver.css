@@ -1,0 +1,27 @@
+/* Quicksilver — Speed — original, local Forge Theme Manager design. */
+:root, body, .dark, .gradio-container, .gradio-container.dark {
+    --av-bg: #101a24;
+    --av-panel: #1b2c3d;
+    --av-alt: #263d51;
+    --av-input: #142332;
+    --av-line: #3d5a70;
+    --av-border: #769cb6;
+    --av-accent: #bde9ff;
+    --av-text: #f0f9ff;
+    --av-muted: #b2c8d8;
+    --av-selected: #34536a;
+    --av-primary: #376b87;
+    --av-bright: #edfbff;
+    --av-primary-dark: #28495f;
+    --av-radius: 7px;
+    --av-wallpaper: radial-gradient(ellipse at 100% 5%,#80c7f12b,transparent 52%),repeating-linear-gradient(155deg,#a4ebff0c 0 1px,transparent 1px 25px),repeating-linear-gradient(155deg,transparent 0 83px,#dff7ff0c 84px 86px,transparent 87px 117px);
+    --av-header: linear-gradient(108deg,#365e78,#203449 46%,#2c5069);
+    --av-generate: linear-gradient(112deg,#416c8a,#32516e 40%,#427b99 42% 46%,#304a63 47% 65%,#3d6c89);
+    --av-primary-hover: linear-gradient(125deg,#376b87,#28495f);
+    --av-progress: linear-gradient(90deg,#bde9ff,#edfbff);
+    --av-progress-text: #09151c;
+    --av-motif: repeating-linear-gradient(155deg,#e8faff 0 5px,#88cbea 6px 8px,transparent 9px 16px);
+    --av-motif-clip: polygon(0 38%,75% 0,100% 0,55% 34%,91% 28%,100% 36%,26% 82%,52% 43%,0 65%);
+    --av-motif-width: 116px;
+    --av-motif-height: 78px;
+}

@@ -1,0 +1,27 @@
+/* Wasp — Wings — original, local Forge Theme Manager design. */
+:root, body, .dark, .gradio-container, .gradio-container.dark {
+    --av-bg: #161711;
+    --av-panel: #25281d;
+    --av-alt: #373923;
+    --av-input: #1d2017;
+    --av-line: #555b36;
+    --av-border: #aa9d57;
+    --av-accent: #f5e278;
+    --av-text: #fbf8e6;
+    --av-muted: #c6c6a9;
+    --av-selected: #494923;
+    --av-primary: #71652b;
+    --av-bright: #fff2b6;
+    --av-primary-dark: #4b4722;
+    --av-radius: 5px;
+    --av-wallpaper: radial-gradient(ellipse at 97% 5%,#c7a62e24,transparent 48%),repeating-linear-gradient(60deg,#e4cb6a0a 0 1px,transparent 1px 39px),repeating-linear-gradient(-60deg,#e4cb6a09 0 1px,transparent 1px 39px);
+    --av-header: linear-gradient(110deg,#4a4926,#272b21 58%,#383a2a);
+    --av-generate: linear-gradient(120deg,#625b2e 0 33%,#383b26 34% 66%,#75652e 67% 100%);
+    --av-primary-hover: linear-gradient(125deg,#71652b,#4b4722);
+    --av-progress: linear-gradient(90deg,#f5e278,#fff2b6);
+    --av-progress-text: #09151c;
+    --av-motif: repeating-linear-gradient(120deg,#ffe38c 0 5px,#baa749 6px 9px,#364435 10px 12px);
+    --av-motif-clip: polygon(0 17%,33% 34%,50% 52%,67% 34%,100% 17%,82% 52%,59% 68%,50% 96%,41% 68%,18% 52%);
+    --av-motif-width: 110px;
+    --av-motif-height: 74px;
+}

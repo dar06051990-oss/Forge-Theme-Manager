@@ -1,0 +1,45 @@
+/* Replace only the original theme selection in Settings while the manager exists. */
+#column_settings_ui:has(#ftm-panel.ftm-ready) #setting_gradio_theme {
+    display: none !important;
+}
+#ftm-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 12px;
+    max-width: 760px;
+    box-sizing: border-box;
+    border: 1px solid var(--border-color-primary, #555);
+    border-radius: var(--block-radius, 8px);
+    color: var(--body-text-color, inherit);
+    background: var(--background-fill-primary, transparent);
+}
+#ftm-panel h3 { margin: 0 0 4px; font-size: 15px; font-weight: 600; }
+#ftm-panel .ftm-row { display: flex; align-items: center; gap: 10px; min-height: 34px; flex-wrap: wrap; }
+#ftm-panel .ftm-row > label { flex: 0 0 138px; color: var(--body-text-color, inherit); }
+#ftm-panel .ftm-row[hidden] { display: none !important; }
+#ftm-panel select, #ftm-panel button, #ftm-panel input[type="file"] {
+    box-sizing: border-box;
+    min-height: 32px;
+    padding: 4px 8px;
+    border: 1px solid var(--input-border-color, #666);
+    border-radius: var(--input-radius, 5px);
+    background: var(--input-background-fill, transparent);
+    color: var(--body-text-color, inherit);
+    font: inherit;
+    max-width: 100%;
+}
+#ftm-panel select { width: min(320px, 100%); cursor: pointer; }
+#ftm-panel select option { background: var(--background-fill-primary, Canvas); color: var(--body-text-color, CanvasText); }
+#ftm-panel button { cursor: pointer; }
+#ftm-panel button:disabled, #ftm-panel select:disabled { opacity:.55; cursor: default; }
+#ftm-panel input[type="color"] { width: 52px; height: 32px; border: 1px solid var(--input-border-color,#666); border-radius:4px; padding: 2px; background:var(--input-background-fill,transparent);cursor:pointer; }
+#ftm-panel .ftm-file-controls, #ftm-panel .ftm-dim-controls { display: flex; align-items:center;gap:8px;flex-wrap:wrap;min-width:0; }
+#ftm-panel .ftm-file-controls { flex:1; }
+#ftm-panel input[type="file"] { flex: 1 1 200px; min-width: 0; width: min(320px,100%); }
+#ftm-panel #ftm-bg-image-name { overflow-wrap:anywhere; color:var(--body-text-color-subdued,inherit); font-size:12px; }
+#ftm-panel input[type="range"] { width: min(235px, 46vw); accent-color: var(--slider-color, var(--color-accent)); }
+#ftm-panel .ftm-status { font-size:12px; color:var(--body-text-color-subdued,inherit); }
+#ftm-panel .ftm-status:empty { display:none; }
+#ftm-panel.ftm-error #ftm-status, #ftm-panel .ftm-error { color:#e27d64; }
+#ftm-select[aria-busy="true"] { cursor:progress; }

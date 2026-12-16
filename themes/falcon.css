@@ -1,0 +1,27 @@
+/* Falcon — Flight — original, local Forge Theme Manager design. */
+:root, body, .dark, .gradio-container, .gradio-container.dark {
+    --av-bg: #121a23;
+    --av-panel: #1e2c3a;
+    --av-alt: #303c4c;
+    --av-input: #172330;
+    --av-line: #415468;
+    --av-border: #9dabbc;
+    --av-accent: #a9dcf4;
+    --av-text: #edf5fc;
+    --av-muted: #afbfcc;
+    --av-selected: #3d4051;
+    --av-primary: #7b4454;
+    --av-bright: #dfefff;
+    --av-primary-dark: #3b3647;
+    --av-radius: 4px;
+    --av-wallpaper: radial-gradient(ellipse at 93% 1%,#80bfe127,transparent 50%),repeating-linear-gradient(25deg,#b2d8e50b 0 1px,transparent 1px 33px),radial-gradient(ellipse at 10% 100%,#9d435722,transparent 50%);
+    --av-header: linear-gradient(105deg,#56313f,#213248 47%,#3c4c60);
+    --av-generate: linear-gradient(115deg,#784153 0 27%,#394f68 28% 72%,#784153 73% 100%);
+    --av-primary-hover: linear-gradient(125deg,#7b4454,#3b3647);
+    --av-progress: linear-gradient(90deg,#a9dcf4,#dfefff);
+    --av-progress-text: #09151c;
+    --av-motif: linear-gradient(160deg,#f1f8ff,#799bb7 30%,#ba5b6d 31% 43%,#e0e8ee 44% 64%,#849ab2 65% 80%,#bd6676);
+    --av-motif-clip: polygon(0 22%,24% 31%,42% 48%,50% 60%,58% 48%,76% 31%,100% 22%,92% 52%,74% 71%,58% 76%,50% 95%,42% 76%,26% 71%,8% 52%);
+    --av-motif-width: 112px;
+    --av-motif-height: 78px;
+}

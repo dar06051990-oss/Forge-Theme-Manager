@@ -1,0 +1,26 @@
+/* Doctor Strange — Mystic — original, local Forge Theme Manager design. */
+:root, body, .dark, .gradio-container, .gradio-container.dark {
+    --av-bg: #17131a;
+    --av-panel: #28222a;
+    --av-alt: #382d34;
+    --av-input: #201b22;
+    --av-line: #5c4540;
+    --av-border: #be9560;
+    --av-accent: #ffd38e;
+    --av-text: #fbf1e8;
+    --av-muted: #c9b8a7;
+    --av-selected: #4d3436;
+    --av-primary: #87603c;
+    --av-bright: #fff2b8;
+    --av-primary-dark: #503727;
+    --av-radius: 6px;
+    --av-wallpaper: radial-gradient(ellipse at 92% 5%,#d49c492e,transparent 49%),repeating-radial-gradient(ellipse at 90% 9%,#f2c37b0c 0 1px,transparent 1px 57px),radial-gradient(ellipse at 0% 95%,#1f648129,transparent 55%);
+    --av-header: linear-gradient(110deg,#59402e,#29232d 47%,#293b48);
+    --av-generate: linear-gradient(120deg,#765435,#48343a 45%,#304e5b 46%,#3f5968 100%);
+    --av-primary-hover: linear-gradient(125deg,#87603c,#503727);
+    --av-progress: linear-gradient(90deg,#ffd38e,#fff2b8);
+    --av-progress-text: #09151c;
+    --av-motif: radial-gradient(circle,transparent 0 31%,#f0ab54 32% 34%,transparent 35% 48%,#ffd17f 49% 52%,transparent 53% 63%,#e3a34f 64% 67%,transparent 68%),repeating-conic-gradient(from 10deg,#e7b76c 0 2deg,transparent 2deg 18deg);
+    --av-motif-clip: circle(47%);
+    --av-motif-radius: 50%;
+}
