@@ -61,15 +61,10 @@
     --av-glow: 0 0 12px color-mix(in srgb,var(--av-accent) 28%,transparent);
 }
 html, body { background-color: var(--av-bg) !important; color-scheme: dark; }
-.gradio-container {
+.gradio-container:not(.modalControls) {
     color: var(--av-text);
     background-color: var(--av-bg) !important;
     background-image: var(--av-wallpaper);
-}
-#quicksettings {
-    background: var(--av-header);
-    border-bottom: 1px solid var(--av-border);
-    box-shadow: 0 2px 12px #0005;
 }
 .gradio-container .tab-nav > button {
     color: var(--av-muted);
