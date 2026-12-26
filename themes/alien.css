@@ -1,0 +1,26 @@
+/* Alien — Bio-Tech — original CSS theme; no game assets. */
+:root, body, .dark, .gradio-container, .gradio-container.dark {
+    --av-bg: #101712;
+    --av-panel: #1a261e;
+    --av-alt: #223429;
+    --av-input: #111b15;
+    --av-line: #3b4e3e;
+    --av-border: #6c8563;
+    --av-accent: #b9e38b;
+    --av-text: #ecf4e3;
+    --av-muted: #afc1a8;
+    --av-selected: #31442e;
+    --av-primary: #445737;
+    --av-bright: #d9f5b5;
+    --av-primary-dark: #283a26;
+    --av-radius: 9px;
+    --av-wallpaper: radial-gradient(ellipse at 82% 6%,#62894928,transparent 56%),repeating-radial-gradient(ellipse at 100% 45%,transparent 0 39px,#94b8790d 40px 42px,transparent 43px 58px),repeating-linear-gradient(145deg,transparent 0 69px,#0c0e0a60 70px 73px,transparent 74px 78px);
+    --av-generate: repeating-linear-gradient(110deg,transparent 0 29px,#afda7f12 30px 31px,transparent 32px 46px),linear-gradient(0deg,#182d20,#3d5340 48%,#203327);
+    --av-primary-hover: linear-gradient(0deg,#29402a,#516b40);
+    --av-progress: linear-gradient(90deg,#91be68,#ddf8b5);
+    --av-progress-text: #09151c;
+    --av-motif: repeating-radial-gradient(ellipse at 12% 50%,#c2e59d 0 2px,#415d36 3px 8px,#17241b 9px 13px);
+    --av-motif-clip: polygon(0 46%,17% 20%,39% 3%,67% 0,86% 13%,100% 40%,90% 66%,66% 93%,41% 100%,26% 82%,52% 74%,72% 52%,68% 30%,43% 25%,17% 74%,0 73%);
+    --av-motif-width: 102px;
+    --av-motif-height: 78px;
+}

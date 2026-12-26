@@ -43,12 +43,27 @@ const indexedDB={open(){
     return req;
 }};
 class MockImage {set src(value){setImmediate(()=>this.onload());}}
-const {normalizeBackground,backgroundCSS}=require('../javascript/forge-theme-manager.js');
+const {normalizeBackground,backgroundCSS,managedThemeCSS}=require('../javascript/forge-theme-manager.js');
 assert.deepEqual(normalizeBackground({mode:'bad',color:'malicious',dim:200,fit:'bad'}),{mode:'theme',color:'#15171c',dim:90,fit:'cover'});
 assert.equal(backgroundCSS({mode:'theme'},'blob:test'),'');
 assert.equal(backgroundCSS({mode:'image'},''),'');
 const avengers=['Iron Man HUD','Thor — Thunder','Hulk — Gamma'];
-const themes=['Default','gradio/glass','gradio/seafoam',...avengers];
+const scifi=['Cyberpunk — Neon District','TRON — Grid','Matrix — Digital Rain','Alien — Bio-Tech','DOOM — Hellforge','Fallout — Retro Terminal','Samurai — Red Moon','Portal — Dual Gates'];
+const themes=['Default','gradio/glass','gradio/seafoam',...avengers,...scifi];
+const legacy='#quicksettings { background:red; border-bottom:1px solid red; }\n.gradio-container { background:var(--av-wallpaper); }';
+const fixed=managedThemeCSS(legacy);
+assert(!fixed.includes('#quicksettings'));
+assert(fixed.includes('.gradio-container:not(.modalControls)'));
+const nativeCSS='#quicksettings { background:transparent; }\n.gradio-container { background:blue; }';
+assert.equal(managedThemeCSS(nativeCSS),nativeCSS);
+for(const shadow of [false,true]) {
+    for(const mode of ['color','image']) {
+        const css=backgroundCSS({mode,color:'#123456'},'blob:test',shadow);
+        assert(css.includes('.gradio-container.gradio-container:not(.modalControls)'));
+        assert(!css.includes('#quicksettings'));
+        assert(!css.includes('.modalControls {'));
+    }
+}
 const payload=(theme,request='')=>({theme,css:':root { --test: '+theme+'; }',fonts:[],request,error:''});
 const pause=()=>new Promise(resolve=>setImmediate(resolve));
 function fixture() {
@@ -68,7 +83,7 @@ function fixture() {
         Option:class extends Element {constructor(label,value){super('option');this.textContent=label;this.value=value;}},
         fetch:async (url,{signal}={})=>{
             assert(url.pathname.startsWith('/prefix/forge-theme-manager/'));
-            if(url.pathname.endsWith('/catalog')) return {ok:true,json:async()=>({themes,default:'Default',avengers})};
+            if(url.pathname.endsWith('/catalog')) return {ok:true,json:async()=>({themes,default:'Default',avengers,scifi})};
             const name=url.searchParams.get('theme'), req=url.searchParams.get('request'); calls.push(name);
             if(name==='gradio/seafoam') return new Promise(resolve=>delayed.push(()=>resolve({ok:true,json:async()=>payload(name,req)})));
             return {ok:true,json:async()=>payload(name,req)};
@@ -89,7 +104,8 @@ function fixture() {
     assert.equal(a.select().parentElement.parentElement.parentElement,a.anchor);
     assert.equal(a.quick.children.length,0);
     assert.deepEqual(a.select().options.map(x=>x.value),themes);
-    assert.deepEqual(a.select().children.map(x=>x.label),['Forge themes','Avengers']);
+    assert.deepEqual(a.select().children.map(x=>x.label),['Forge themes','Avengers','Sci-Fi & Games']);
+    for(const name of scifi) {await a.select().choose(name);assert.equal(a.active(),'Active: '+name);}
     await a.select().choose('Thor — Thunder');assert.equal(a.active(),'Active: Thor — Thunder');
     await a.select().choose('Hulk — Gamma');assert.equal(a.active(),'Active: Hulk — Gamma');
     await a.select().choose('Iron Man HUD');await pause();
@@ -122,8 +138,9 @@ function fixture() {
     const dim=a.control('ftm-bg-dim');dim.value='65';dim.listeners.input();
     assert(a.background().includes('background-size:contain'));
     assert(a.background().includes('0.65'));
+    await a.select().choose('Portal — Dual Gates');assert.equal(a.active(),'Active: Portal — Dual Gates');
     const b=fixture();for(let i=0;i<6;i++)await pause();
-    assert.equal(b.active(),'Active: Iron Man HUD');
+    assert.equal(b.active(),'Active: Portal — Dual Gates');
     assert.equal(b.calls.length,0);
     assert.equal(b.control('ftm-bg-mode').value,'image');
     assert.equal(b.control('ftm-bg-image-name').textContent,'wallpaper.png');
@@ -137,5 +154,5 @@ function fixture() {
     const c=fixture();await pause();await pause();
     assert.equal(c.active(),'Active: Default');
     assert.equal(c.select().options.some(o=>o.value==='Forge original'),false);
-    console.log('PASS: settings mount, remount, themes, stale response, color and image background, fit/dimming, image persistence/removal, old selection migration');
+    console.log('PASS: settings mount, remount, collections, protected surfaces, stale response, color and image background, fit/dimming, image persistence/removal, old selection migration');
 })().catch(err=>{console.error(err);process.exitCode=1;});

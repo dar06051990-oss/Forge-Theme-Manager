@@ -4,7 +4,7 @@ Live theme and wallpaper customization for Stable Diffusion WebUI Forge, develop
 
 ## Features
 
-- Native Forge themes and a collection of 17 bundled Avengers-inspired dark themes.
+- Native Forge themes and 25 bundled custom themes: 17 Avengers-inspired designs and 8 Sci-Fi & Games designs.
 - Live theme switching in **Settings → User Interface → Theme & background**.
 - Independent background selection: original theme background, solid color, or your own image.
 - Wallpaper scaling (fill, fit, stretch) and adjustable darkening.
@@ -59,11 +59,25 @@ Settings are stored locally in the browser's localStorage, and custom wallpapers
 | War Machine — Armor | Graphite metallic armor |
 | Quicksilver — Speed | Silver-blue speed lines |
 
-Each theme has a different palette, background pattern, Generate button styling and geometric corner decoration. The ornaments do not intercept clicks and are hidden on narrow screens. The collection is an unofficial fan-inspired CSS design; it does not include official character artwork, and is not affiliated with Marvel or its rights holders.
+### Sci-Fi & Games
+| Theme | Style |
+|---|---|
+| Cyberpunk — Neon District | Gold and cyan, diagonal neon stripes |
+| TRON — Grid | Cyan on dark blue, geometric grid and luminous ring |
+| Matrix — Digital Rain | Green phosphor, digital rain-inspired pattern |
+| Alien — Bio-Tech | Olive-gray, organic ribbed texture |
+| DOOM — Hellforge | Ember-orange, armored industrial geometry |
+| Fallout — Retro Terminal | Olive green, retro CRT scanlines |
+| Samurai — Red Moon | Ink and burgundy, red moon and diagonal strokes |
+| Portal — Dual Gates | Steel blue, cyan and amber, twin energy rings |
+
+The quicksettings area has no extra background, border or shadow. The lightbox toolbar is excluded from theme and custom wallpaper backgrounds, so it retains the native Forge appearance and opacity.
+
+Each theme has a different palette, background pattern, Generate button styling and geometric corner decoration. The ornaments do not intercept clicks and are hidden on narrow screens. The collection is an unofficial fan-inspired CSS design; it does not include official character artwork, and is not affiliated with Marvel, game publishers, or any other rights holders. All patterns use original CSS geometry, with no official game or movie assets.
 
 ## Customize
 
-The bundled themes are ordinary CSS files in `themes/`. Edit the individual palette files to change colors or effects. The Avengers palettes share `themes/avengers-base.css`; the original Iron Man HUD has its own CSS.
+The bundled themes are ordinary CSS files in `themes/`. Edit the individual palette files to change colors or effects. The Avengers and Sci-Fi & Games palettes share `themes/avengers-base.css`; the original Iron Man HUD has its own CSS.
 
 The extension temporarily suspends a separately loaded `user.css` stylesheet in the browser to prevent conflicts with managed themes. Disable the extension and reload Forge to restore native styling. The original files remain untouched.
 

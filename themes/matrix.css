@@ -1,0 +1,26 @@
+/* Matrix — Digital Rain — original CSS theme; no game assets. */
+:root, body, .dark, .gradio-container, .gradio-container.dark {
+    --av-bg: #080f0b;
+    --av-panel: #112018;
+    --av-alt: #1a2c20;
+    --av-input: #0b160e;
+    --av-line: #2a4831;
+    --av-border: #40764c;
+    --av-accent: #8df59a;
+    --av-text: #e6f8e9;
+    --av-muted: #9aba9c;
+    --av-selected: #21402a;
+    --av-primary: #285c37;
+    --av-bright: #b7ffba;
+    --av-primary-dark: #173822;
+    --av-radius: 2px;
+    --av-wallpaper: linear-gradient(180deg,#0e482020,transparent 40%,#1ad9400c),repeating-linear-gradient(90deg,transparent 0 19px,#35f56d0c 19px 20px,transparent 20px 38px),repeating-linear-gradient(90deg,transparent 0 46px,#60f08008 46px 51px,transparent 51px 83px),repeating-linear-gradient(0deg,transparent 0 8px,#0a100d6b 8px 10px);
+    --av-generate: repeating-linear-gradient(0deg,#8dff8b0a 0 1px,transparent 1px 4px),linear-gradient(90deg,#10281a,#245b34,#10281a);
+    --av-primary-hover: linear-gradient(90deg,#21492b,#2c6b3e,#21492b);
+    --av-progress: linear-gradient(90deg,#50d77e,#baffbd);
+    --av-progress-text: #09151c;
+    --av-motif: repeating-linear-gradient(90deg,#86f8a8 0 3px,transparent 3px 8px),repeating-linear-gradient(0deg,#122f21 0 3px,transparent 3px 10px);
+    --av-motif-clip: polygon(0 0,100% 0,100% 17%,89% 17%,89% 70%,74% 70%,74% 35%,63% 35%,63% 98%,49% 98%,49% 20%,34% 20%,34% 60%,22% 60%,22% 29%,10% 29%,10% 84%,0 84%);
+    --av-motif-width: 92px;
+    --av-motif-height: 92px;
+}

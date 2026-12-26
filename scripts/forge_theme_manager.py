@@ -1,4 +1,4 @@
-"""Forge Theme Manager v1.0.0 — live appearance only."""
+"""Forge Theme Manager v1.1.0 — live appearance only."""
 from pathlib import Path
 from threading import RLock
 
@@ -26,6 +26,16 @@ AVENGERS = {
     'War Machine — Armor': 'war-machine.css',
     'Quicksilver — Speed': 'quicksilver.css',
 }
+SCI_FI = {
+    'Cyberpunk — Neon District': 'cyberpunk.css',
+    'TRON — Grid': 'tron.css',
+    'Matrix — Digital Rain': 'matrix.css',
+    'Alien — Bio-Tech': 'alien.css',
+    'DOOM — Hellforge': 'doom.css',
+    'Fallout — Retro Terminal': 'fallout.css',
+    'Samurai — Red Moon': 'samurai.css',
+    'Portal — Dual Gates': 'portal.css',
+}
 LOCAL_CLASSES = {'Default': 'Default', 'gradio/base': 'Base', 'gradio/glass': 'Glass',
                  'gradio/monochrome': 'Monochrome', 'gradio/soft': 'Soft'}
 FONT_ARGS = dict(font=['Source Sans Pro', 'ui-sans-serif', 'system-ui', 'sans-serif'],
@@ -37,7 +47,7 @@ _lock = RLock()
 
 def choices():
     # Use the actual Forge list rather than inventing approximations.
-    return list(dict.fromkeys(['Default', *shared_gradio_themes.gradio_hf_hub_themes, IRON, *AVENGERS]))
+    return list(dict.fromkeys(['Default', *shared_gradio_themes.gradio_hf_hub_themes, IRON, *AVENGERS, *SCI_FI]))
 
 
 def packet(theme, css='', fonts=(), request='', error=''):
@@ -52,9 +62,9 @@ def theme_packet(name, request=''):
             return dict(_cache[name], request=request)
         if name == IRON:
             result = packet(name, (ROOT / 'themes' / 'iron-man-hud.css').read_text(encoding='utf-8'))
-        elif name in AVENGERS:
+        elif name in AVENGERS or name in SCI_FI:
             common = (ROOT / 'themes' / 'avengers-base.css').read_text(encoding='utf-8')
-            palette = (ROOT / 'themes' / AVENGERS[name]).read_text(encoding='utf-8')
+            palette = (ROOT / 'themes' / (AVENGERS if name in AVENGERS else SCI_FI)[name]).read_text(encoding='utf-8')
             result = packet(name, common + '\n' + palette)
         else:
             if name in LOCAL_CLASSES:
@@ -105,7 +115,7 @@ def catalog():
     names = choices()
     configured = getattr(shared.opts, 'gradio_theme', 'Default')
     return {'themes': names, 'default': configured if configured in names else 'Default',
-            'avengers': [IRON, *AVENGERS]}
+            'avengers': [IRON, *AVENGERS], 'scifi': list(SCI_FI)}
 
 
 def request_theme(theme: str, request: str = ''):

@@ -1,0 +1,26 @@
+/* Cyberpunk — Neon District — original CSS theme; no game assets. */
+:root, body, .dark, .gradio-container, .gradio-container.dark {
+    --av-bg: #10101c;
+    --av-panel: #1b1b2b;
+    --av-alt: #29253b;
+    --av-input: #141522;
+    --av-line: #423653;
+    --av-border: #a4618d;
+    --av-accent: #ffdb57;
+    --av-text: #fbf3ff;
+    --av-muted: #c2b7d5;
+    --av-selected: #3e304c;
+    --av-primary: #685030;
+    --av-bright: #fff194;
+    --av-primary-dark: #463047;
+    --av-radius: 3px;
+    --av-wallpaper: radial-gradient(ellipse at 82% 12%,#d8289430,transparent 50%),radial-gradient(ellipse at 12% 82%,#1ba9c21c,transparent 45%),repeating-linear-gradient(135deg,#f4d4410b 0 1px,transparent 1px 68px),repeating-linear-gradient(90deg,transparent 0 78px,#23a9ca0d 79px 80px);
+    --av-generate: linear-gradient(108deg,#59384d 0 22%,#61451e 22% 25%,#46303d 25% 76%,#12616a 76% 79%,#30384b 79%);
+    --av-primary-hover: linear-gradient(108deg,#764d65,#695124 24%,#3b5661 95%);
+    --av-progress: linear-gradient(90deg,#ffdb57,#ff9dc2,#53e4eb);
+    --av-progress-text: #09151c;
+    --av-motif: repeating-linear-gradient(135deg,#ffdc59 0 7px,#f79b4f 8px 10px,#172b40 11px 15px,#58d9e4 16px 18px,#172b40 19px 23px);
+    --av-motif-clip: polygon(0 0,100% 0,100% 20%,47% 20%,24% 56%,64% 56%,100% 95%,73% 95%,52% 76%,0 76%,0 46%,28% 8%,0 8%);
+    --av-motif-width: 126px;
+    --av-motif-height: 72px;
+}

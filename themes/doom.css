@@ -1,0 +1,26 @@
+/* DOOM — Hellforge — original CSS theme; no game assets. */
+:root, body, .dark, .gradio-container, .gradio-container.dark {
+    --av-bg: #1d1412;
+    --av-panel: #2b1d19;
+    --av-alt: #392923;
+    --av-input: #211612;
+    --av-line: #53372c;
+    --av-border: #99714d;
+    --av-accent: #ffc07b;
+    --av-text: #fff0e2;
+    --av-muted: #d4b7a6;
+    --av-selected: #553325;
+    --av-primary: #78432c;
+    --av-bright: #ffe1a9;
+    --av-primary-dark: #49271f;
+    --av-radius: 2px;
+    --av-wallpaper: radial-gradient(ellipse at 78% 100%,#ff551e23,transparent 53%),repeating-linear-gradient(135deg,#eaa36c0b 0 1px,transparent 1px 38px),repeating-linear-gradient(45deg,#00000025 0 4px,transparent 4px 38px),linear-gradient(135deg,transparent,#3d1b1750);
+    --av-generate: repeating-linear-gradient(135deg,transparent 0 38px,#ffae5b12 39px 42px,transparent 43px 56px),linear-gradient(0deg,#3c211a,#70402c 46%,#47271f);
+    --av-primary-hover: linear-gradient(0deg,#523025,#905436);
+    --av-progress: linear-gradient(90deg,#ed875b,#ffd48d);
+    --av-progress-text: #09151c;
+    --av-motif: linear-gradient(172deg,#ffcf7d 0 24%,#9f492d 25% 54%,#542923 55% 64%,#eda35c 65% 75%,#341c19 76%);
+    --av-motif-clip: polygon(0 4%,31% 18%,47% 47%,64% 18%,100% 4%,79% 38%,95% 55%,68% 65%,57% 100%,43% 100%,31% 64%,4% 56%,20% 38%);
+    --av-motif-width: 113px;
+    --av-motif-height: 74px;
+}

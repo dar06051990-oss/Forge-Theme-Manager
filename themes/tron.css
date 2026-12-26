@@ -1,0 +1,26 @@
+/* TRON — Grid — original CSS theme; no game assets. */
+:root, body, .dark, .gradio-container, .gradio-container.dark {
+    --av-bg: #08121a;
+    --av-panel: #101f2b;
+    --av-alt: #162b39;
+    --av-input: #0b1923;
+    --av-line: #294452;
+    --av-border: #397b8d;
+    --av-accent: #76efff;
+    --av-text: #e8faff;
+    --av-muted: #9cbfce;
+    --av-selected: #193b49;
+    --av-primary: #21586a;
+    --av-bright: #b0f7ff;
+    --av-primary-dark: #102f40;
+    --av-radius: 3px;
+    --av-wallpaper: radial-gradient(ellipse at 50% 95%,#0079c529,transparent 58%),repeating-linear-gradient(0deg,#54e4ff10 0 1px,transparent 1px 56px),repeating-linear-gradient(90deg,#54e4ff10 0 1px,transparent 1px 56px),repeating-linear-gradient(135deg,transparent 0 118px,#36b7e00a 119px 120px);
+    --av-generate: linear-gradient(0deg,#1c719266 0 2px,transparent 2px calc(100% - 2px),#32caff66 calc(100% - 2px)),linear-gradient(90deg,#12384a,#17303f 25% 75%,#12384a);
+    --av-primary-hover: linear-gradient(90deg,#1b566b,#1d455b,#1b566b);
+    --av-progress: linear-gradient(90deg,#45b8e2,#9af5ff);
+    --av-progress-text: #09151c;
+    --av-motif: repeating-conic-gradient(from 22.5deg,#75eeff 0 11deg,#164a6d 11deg 13deg,transparent 13deg 45deg);
+    --av-motif-clip: polygon(evenodd,50% 0,86% 14%,100% 50%,86% 86%,50% 100%,14% 86%,0 50%,14% 14%,50% 0,50% 19%,29% 29%,19% 50%,29% 71%,50% 81%,71% 71%,81% 50%,71% 29%,50% 19%);
+    --av-motif-width: 78px;
+    --av-motif-height: 78px;
+}

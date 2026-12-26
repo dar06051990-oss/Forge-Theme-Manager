@@ -1,0 +1,26 @@
+/* Fallout — Retro Terminal — original CSS theme; no game assets. */
+:root, body, .dark, .gradio-container, .gradio-container.dark {
+    --av-bg: #14180e;
+    --av-panel: #20271b;
+    --av-alt: #343d28;
+    --av-input: #161e12;
+    --av-line: #424d33;
+    --av-border: #7e9758;
+    --av-accent: #ccec91;
+    --av-text: #f0f3de;
+    --av-muted: #c2c9a9;
+    --av-selected: #39482a;
+    --av-primary: #526c35;
+    --av-bright: #eaffb8;
+    --av-primary-dark: #2a3c22;
+    --av-radius: 5px;
+    --av-wallpaper: radial-gradient(ellipse at 48% 15%,#789d421f,transparent 60%),repeating-linear-gradient(0deg,#b8ed740b 0 1px,transparent 1px 4px),linear-gradient(90deg,#00000025,transparent 18% 82%,#00000025);
+    --av-generate: repeating-linear-gradient(0deg,#b7ef7b12 0 1px,transparent 1px 5px),linear-gradient(90deg,#394829,#4f6034 20%,#43552c 80%,#303e23);
+    --av-primary-hover: linear-gradient(90deg,#4c6232,#59733d,#4c6232);
+    --av-progress: linear-gradient(90deg,#a4d16b,#e7ffad);
+    --av-progress-text: #09151c;
+    --av-motif: repeating-linear-gradient(0deg,#d5e990 0 4px,#6e8448 4px 8px,#233521 8px 11px);
+    --av-motif-clip: polygon(0 0,100% 0,100% 16%,17% 16%,17% 34%,35% 34%,35% 48%,17% 48%,17% 84%,83% 84%,83% 62%,57% 62%,57% 48%,100% 48%,100% 100%,0 100%);
+    --av-motif-width: 96px;
+    --av-motif-height: 66px;
+}

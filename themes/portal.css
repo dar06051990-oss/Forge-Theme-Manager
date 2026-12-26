@@ -1,0 +1,26 @@
+/* Portal — Dual Gates — original CSS theme; no game assets. */
+:root, body, .dark, .gradio-container, .gradio-container.dark {
+    --av-bg: #18212b;
+    --av-panel: #27323f;
+    --av-alt: #354352;
+    --av-input: #1e2935;
+    --av-line: #46596a;
+    --av-border: #7d95aa;
+    --av-accent: #c3eaff;
+    --av-text: #f2f7fb;
+    --av-muted: #b6cad9;
+    --av-selected: #3d4f60;
+    --av-primary: #435e76;
+    --av-bright: #e9f4ff;
+    --av-primary-dark: #2f4355;
+    --av-radius: 8px;
+    --av-wallpaper: radial-gradient(ellipse at 0% 36%,#1c92d52b,transparent 49%),radial-gradient(ellipse at 100% 69%,#e48c362b,transparent 46%),repeating-linear-gradient(0deg,#d6e9f311 0 1px,transparent 1px 92px),repeating-linear-gradient(90deg,#d6e9f30b 0 1px,transparent 1px 92px);
+    --av-generate: linear-gradient(90deg,#23688a66 0 3%,transparent 14% 86%,#d6863c55 97% 100%),linear-gradient(0deg,#354553,#4e6173);
+    --av-primary-hover: linear-gradient(90deg,#276f9a,#4b657a 44%,#576171 56%,#8c592c);
+    --av-progress: linear-gradient(90deg,#8adfff,#d9e7f0,#ffcb89);
+    --av-progress-text: #09151c;
+    --av-motif: radial-gradient(ellipse 24% 48% at 25% 50%,transparent 55%,#61cfff 61% 75%,#287eab 80%,transparent 95%),radial-gradient(ellipse 24% 48% at 75% 50%,transparent 55%,#ffb55c 61% 75%,#a96328 80%,transparent 95%);
+    --av-motif-clip: inset(0 round 8px);
+    --av-motif-width: 122px;
+    --av-motif-height: 84px;
+}

@@ -77,12 +77,16 @@ def main():
         assert data['default'] == 'gradio/glass'
         assert data['avengers'] == [ftm.IRON, *ftm.AVENGERS]
         assert len(data['avengers']) == 17
-        assert data['themes'][-17:] == data['avengers']
+        assert data['scifi'] == list(ftm.SCI_FI)
+        assert len(data['scifi']) == 8
+        assert data['themes'][-25:] == data['avengers'] + data['scifi']
         assert len(data['themes']) == len(set(data['themes']))
         base = (ROOT / 'themes/avengers-base.css').read_text(encoding='utf-8')
-        palettes, motifs = set(), set()
+        palettes, motifs, wallpapers, buttons = set(), set(), set(), set()
         import re
-        for name,filename in ftm.AVENGERS.items():
+        assert '.gradio-container:not(.modalControls) {' in base
+        assert not re.search(r'#quicksettings\s*\{',base)
+        for name,filename in {**ftm.AVENGERS, **ftm.SCI_FI}.items():
             p = client.get(url+'theme',params={'theme':name,'request':'avengers'}).json()
             assert p['theme']==name and p['request']=='avengers' and not p['error']
             assert p['fonts']==[] and p['css'].startswith(base)
@@ -93,7 +97,27 @@ def main():
             palette=re.search(r'--av-bg: (#[0-9a-f]{6});',css).group(1)
             motif=re.search(r'--av-motif: (.+);',css).group(1)
             palettes.add(palette);motifs.add(motif)
-        assert len(palettes)==len(motifs)==len(ftm.AVENGERS)
+            wallpapers.add(re.search(r'--av-wallpaper: (.+);',css).group(1))
+            buttons.add(re.search(r'--av-generate: (.+);',css).group(1))
+            if name in ftm.SCI_FI:
+                # A new palette only defines variables; cannot style protected surfaces.
+                assert not re.search(r'quicksettings|modalControls|lightbox',css)
+                assert css.count('{') == 1
+                assert '--av-header:' not in css
+                def lum(hexcolor):
+                    rgb = [int(hexcolor[i:i+2],16)/255 for i in (1,3,5)]
+                    return sum(w*(v/12.92 if v<=.04045 else ((v+.055)/1.055)**2.4)
+                               for w,v in zip((.2126,.7152,.0722),rgb))
+                def col(variable):
+                    return lum(re.search(r'--av-'+variable+r': (#[0-9a-f]{6});',css).group(1))
+                for fg in ('text','muted','accent'):
+                    for bg in ('bg','panel','input','alt'):
+                        assert (col(fg)+.05)/(col(bg)+.05)>=4.5,(name,fg,bg)
+
+        assert len(palettes)==len(motifs)==len(wallpapers)==len(buttons)==len(ftm.AVENGERS)+len(ftm.SCI_FI)
+        iron = (ROOT/'themes/iron-man-hud.css').read_text(encoding='utf-8')
+        assert '.gradio-container:not(.modalControls) {' in iron
+        assert not re.search(r'#quicksettings\s*\{',iron)
         assert '62e5ff' in client.get(url+'theme', params={'theme':ftm.IRON}).json()['css']
         for name in ftm.LOCAL_CLASSES:
             p = client.get(url+'theme', params={'theme':name}).json()
@@ -106,7 +130,7 @@ def main():
             assert client.get(url+'theme', params={'theme':'gradio/seafoam','request':'req-2'}).json()['request'] == 'req-2'
             assert remote.call_count == 1
         assert client.get(url+'theme', params={'theme':'../bad'}).json()['error']
-        print('PASS: FastAPI endpoints, native list without duplicate, theme generation, HUD, caching, validation. Gradio:', gr.__version__)
+        print('PASS: FastAPI endpoints, native list without duplicate, 25 custom themes, distinct patterns, contrast and protected surfaces, caching, validation. Gradio:', gr.__version__)
 
 if __name__ == '__main__':
     main()

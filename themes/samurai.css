@@ -1,0 +1,26 @@
+/* Samurai — Red Moon — original CSS theme; no game assets. */
+:root, body, .dark, .gradio-container, .gradio-container.dark {
+    --av-bg: #1d131a;
+    --av-panel: #2c2029;
+    --av-alt: #382833;
+    --av-input: #211721;
+    --av-line: #583e4a;
+    --av-border: #90636f;
+    --av-accent: #f0bfc2;
+    --av-text: #fbf0ea;
+    --av-muted: #cdb3b9;
+    --av-selected: #50303b;
+    --av-primary: #733b48;
+    --av-bright: #ffe1d7;
+    --av-primary-dark: #47262f;
+    --av-radius: 8px;
+    --av-wallpaper: radial-gradient(circle at 83% 9%,#ba425132 0 95px,#cb515c1b 96px 98px,transparent 99px),linear-gradient(165deg,transparent 0 57%,#aa53700e 57% 57.2%,transparent 57.3%),repeating-linear-gradient(172deg,transparent 0 80px,#e6a4a60c 81px 82px,transparent 83px 128px),radial-gradient(ellipse at 20% 100%,#762c4924,transparent 52%);
+    --av-generate: linear-gradient(105deg,transparent 0 18%,#f4bcaf22 18% 19%,transparent 19% 82%,#f4bcaf22 82% 83%,transparent 83%),linear-gradient(100deg,#46232d,#692d40,#402e3d);
+    --av-primary-hover: linear-gradient(100deg,#6c3442,#86445a,#543648);
+    --av-progress: linear-gradient(90deg,#e89895,#ffe0cb);
+    --av-progress-text: #09151c;
+    --av-motif: linear-gradient(166deg,#e7a49c 0 46%,#5b2b38 47% 52%,#dc716d 53% 70%,#6b3544 71% 74%,#cf7b73 75%);
+    --av-motif-clip: circle(46% at 50% 50%);
+    --av-motif-width: 84px;
+    --av-motif-height: 84px;
+}

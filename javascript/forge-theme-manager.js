@@ -1,4 +1,4 @@
-/* Forge Theme Manager v1.0.0. No native CSS files or Forge config changes. */
+/* Forge Theme Manager v1.1.0. No native CSS files or Forge config changes. */
 (() => {
 'use strict';
 const DEFAULT = 'Default', KEY = 'forge-theme-manager:v1:';
@@ -290,13 +290,18 @@ function mountPicker() {
     const names=catalog ? catalog.themes : [selected];
     const currentNames=Array.from(select.options,o=>o.value);
     if(JSON.stringify(names)!==JSON.stringify(currentNames)) {
-        const collection=catalog?.avengers || [];
-        if(collection.length) {
+        const groups=[['Avengers',catalog?.avengers || []],
+            ['Sci-Fi & Games',catalog?.scifi || []]].filter(([,items])=>items.length);
+        if(groups.length) {
+            const grouped=new Set(groups.flatMap(([,items])=>items));
             const native=make('optgroup');native.label='Forge themes';
-            native.append(...names.filter(name=>!collection.includes(name)).map(name=>new Option(name,name)));
-            const avengers=make('optgroup');avengers.label='Avengers';
-            avengers.append(...names.filter(name=>collection.includes(name)).map(name=>new Option(name,name)));
-            select.replaceChildren(native,avengers);
+            native.append(...names.filter(name=>!grouped.has(name)).map(name=>new Option(name,name)));
+            const collections=groups.map(([label,items])=>{
+                const group=make('optgroup');group.label=label;
+                group.append(...names.filter(name=>items.includes(name)).map(name=>new Option(name,name)));
+                return group;
+            });
+            select.replaceChildren(native,...collections);
         } else select.replaceChildren(...names.map(name=>new Option(name,name)));
     }
     panel.classList.toggle('ftm-ready',!!catalog);
@@ -312,9 +317,11 @@ async function loadCatalog() {
         const data = await json(route('catalog'));
         if (!Array.isArray(data.themes) || !data.themes.includes(DEFAULT)
             || !data.themes.every(x => typeof x === 'string')) throw new Error('Invalid theme list');
-        catalog = {themes: [...new Set(data.themes)], default: data.default,
-            avengers: Array.isArray(data.avengers) ? data.avengers.filter(x=>data.themes.includes(x)) : []};
-        catalog.themes = [...catalog.themes.filter(x=>!catalog.avengers.includes(x)), ...catalog.themes.filter(x=>catalog.avengers.includes(x))];
+        const names=[...new Set(data.themes)];
+        const avengers=Array.isArray(data.avengers) ? names.filter(x=>data.avengers.includes(x)) : [];
+        const scifi=Array.isArray(data.scifi) ? names.filter(x=>data.scifi.includes(x)&&!avengers.includes(x)) : [];
+        catalog={themes:[...names.filter(x=>!avengers.includes(x)&&!scifi.includes(x)),...avengers,...scifi],
+            default:data.default,avengers,scifi};
         const previous = saved();
         const preferred = previous?.theme === 'Forge original' ? DEFAULT :
             catalog.themes.includes(previous?.theme) ? previous.theme :
