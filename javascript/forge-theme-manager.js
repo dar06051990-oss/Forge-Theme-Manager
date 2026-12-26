@@ -19,7 +19,7 @@ function normalizeBackground(raw) {
 function backgroundCSS(state, imageURL, shadow=false) {
     const {mode,color,dim,fit} = normalizeBackground(state);
     if (mode === 'theme' || (mode === 'image' && !imageURL)) return '';
-    const surface = '.gradio-container.gradio-container, gradio-app' + (shadow ? ', :host' : '');
+    const surface = '.gradio-container.gradio-container:not(.modalControls), gradio-app' + (shadow ? ', :host' : '');
     if (mode === 'color') {
         return 'html, html body, ' + surface + ' { background: ' + color + ' !important; }';
     }
@@ -31,8 +31,18 @@ function backgroundCSS(state, imageURL, shadow=false) {
         'background-size:'+size+' !important; background-position:center center !important; background-repeat:no-repeat !important; background-attachment:fixed !important; }\n' +
         surface + ' { background:transparent !important; }';
 }
+// Previously selected bundled themes can still contain the v1.0.0 CSS in
+// localStorage. Correct only those two known rules when applying such a packet.
+// Forge's own theme variables, toolbar hover opacity and geometry are untouched.
+function managedThemeCSS(css, shadow=false) {
+    if (css.includes('var(--av-wallpaper)') || css.includes('var(--hud-bg)')) {
+        css = css.replace(/(^|\n)[ \t]*#quicksettings[ \t]*\{[^{}]*\}/g, '$1');
+        css = css.replace(/(^|\n)([ \t]*)\.gradio-container[ \t]*\{/g, '$1$2.gradio-container:not(.modalControls) {');
+    }
+    return shadow ? css.replace(/:root\b/g, ':host') : css;
+}
 // Simple pure state helpers for regression tests.
-if (typeof module !== 'undefined' && module.exports) { module.exports = {valid, decide, normalizeBackground, backgroundCSS}; return; }
+if (typeof module !== 'undefined' && module.exports) { module.exports = {valid, decide, normalizeBackground, backgroundCSS, managedThemeCSS}; return; }
 const store = new Map(), styles = new Map(), fontLinks = new Map(), suspendedUserCSS = new Map();
 const key = KEY + location.pathname;
 const bgKey = 'forge-theme-manager:background:v1:' + location.pathname;
@@ -193,7 +203,7 @@ function installStyles(p) {
     for (const target of targets) {
         const style = getStyle(target);
         // In the shadow tree :root cannot match; :host exposes light variables.
-        const css = target instanceof ShadowRoot ? p.css.replace(/:root\b/g, ':host') : p.css;
+        const css = managedThemeCSS(p.css, target instanceof ShadowRoot);
         if (style.textContent !== css) style.textContent = css;
     }
 }
