@@ -85,7 +85,7 @@
 
 /* 3. Фон: металлические панели, мягкая сетка HUD */
 html, body { background-color: var(--hud-bg) !important; color-scheme: dark; }
-.gradio-container {
+.gradio-container:not(.modalControls) {
     background-color: var(--hud-bg) !important;
     background-image:
       radial-gradient(ellipse at 90% 0%, #61162335, transparent 48%),
@@ -97,11 +97,6 @@ html, body { background-color: var(--hud-bg) !important; color-scheme: dark; }
 }
 
 /* 4. Верхняя панель и вкладки */
-#quicksettings {
-    background: linear-gradient(115deg,#36161e,#19171c 42%,#281c20);
-    border-bottom: 1px solid var(--hud-gold-dim);
-    box-shadow: 0 2px 14px #0008;
-}
 .gradio-container .tab-nav > button {
     color: var(--hud-muted);
     border-bottom: 2px solid transparent;
